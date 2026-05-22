@@ -1,6 +1,8 @@
 pub mod task1;
 pub mod struc;
 pub mod closure;
+pub mod option_prac;
+pub mod excercise_2;
 fn main() {
     // println!("Fibonacci Through loop");
     // let mut x= task1::fibonacci(4);
@@ -13,5 +15,21 @@ fn main() {
     // println!("Fizz Buzz Through recursion");
     // task1::fizz_buzz_recusrion(15);
     // struc::test_struct();
-    struc::test_struct();
+    // struc::test_struct();
+
+    // let a=option_prac::teste_option_enum();
+    // println!("Option enum value: {:?}",a.unwrap());
+
+    let screen =vec![
+        excercise_2::Component::Label("Hello, World!".to_string()),
+        excercise_2::Component::Button { text: "Click Me".to_string(), is_enabled: true },
+        excercise_2::Component::Slider { current_value: 50.0, max_value: 100.0 },
+        excercise_2::Component::Divider,
+    ];
+    excercise_2::render_component(&screen[0]);
+    excercise_2::render_component(&screen[1]);
+    excercise_2::render_component(&screen[2]);
+    excercise_2::render_component(&screen[3]);
+
+
 }
