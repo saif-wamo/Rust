@@ -3,6 +3,7 @@ pub mod struc;
 pub mod closure;
 pub mod option_prac;
 pub mod excercise_2;
+pub mod match_prac;
 fn main() {
     // println!("Fibonacci Through loop");
     // let mut x= task1::fibonacci(4);
@@ -20,16 +21,33 @@ fn main() {
     // let a=option_prac::teste_option_enum();
     // println!("Option enum value: {:?}",a.unwrap());
 
-    let screen =vec![
-        excercise_2::Component::Label("Hello, World!".to_string()),
-        excercise_2::Component::Button { text: "Click Me".to_string(), is_enabled: true },
-        excercise_2::Component::Slider { current_value: 50.0, max_value: 100.0 },
-        excercise_2::Component::Divider,
-    ];
-    excercise_2::render_component(&screen[0]);
-    excercise_2::render_component(&screen[1]);
-    excercise_2::render_component(&screen[2]);
-    excercise_2::render_component(&screen[3]);
+    // let screen =vec![
+    //     excercise_2::Component::Label("Hello, World!".to_string()),
+    //     excercise_2::Component::Button { text: "Click Me".to_string(), is_enabled: true },
+    //     excercise_2::Component::Slider { current_value: 50.0, max_value: 100.0 },
+    //     excercise_2::Component::Divider,
+    // ];
+    // excercise_2::render_component(&screen[0]);
+    // excercise_2::render_component(&screen[1]);
+    // excercise_2::render_component(&screen[2]);
+    // excercise_2::render_component(&screen[3]);
+
+    // let player=(5,3,2);
+    // let destination=(10,10,10);
+    
+    // let result=match_prac::compare(player, destination);
+    // println!("{}",result);
+
+    // let mut network_stream=vec![30,60,20,10,100];
+    // match_prac::check_network_stream(network_stream);
+
+    match_prac::destruct_prac();
+
+    match_prac::destruct_prac2();
+
+
+
+
 
 
 }
