@@ -4,6 +4,8 @@ pub mod closure;
 pub mod option_prac;
 pub mod excercise_2;
 pub mod match_prac;
+pub mod myhashmap;
+
 fn main() {
     // println!("Fibonacci Through loop");
     // let mut x= task1::fibonacci(4);
@@ -41,11 +43,14 @@ fn main() {
     // let mut network_stream=vec![30,60,20,10,100];
     // match_prac::check_network_stream(network_stream);
 
-    match_prac::destruct_prac();
+    // match_prac::destruct_prac();
 
-    match_prac::destruct_prac2();
-
-
+    // match_prac::destruct_prac2();
+    
+    myhashmap::vector_prac();
+    myhashmap::hashmap_prac();
+    myhashmap::hashset_prac();
+    myhashmap::btreemap_prac(); 
 
 
 
