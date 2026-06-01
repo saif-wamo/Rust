@@ -5,6 +5,9 @@ pub mod option_prac;
 pub mod excercise_2;
 pub mod match_prac;
 pub mod myhashmap;
+pub mod str_string;
+pub mod iterator;
+pub mod adapter;
 
 fn main() {
     // println!("Fibonacci Through loop");
@@ -47,12 +50,27 @@ fn main() {
 
     // match_prac::destruct_prac2();
     
-    myhashmap::vector_prac();
-    myhashmap::hashmap_prac();
-    myhashmap::hashset_prac();
-    myhashmap::btreemap_prac(); 
+    // myhashmap::vector_prac();
+    // myhashmap::hashmap_prac();
+    // myhashmap::hashset_prac();
+    // myhashmap::btreemap_prac(); 
 
+    // let input="Hello, World!";
+    // let result=str_string::string_man(input);
+    // result.to_uppercase();
+    // println!("Result: {}", result);
 
+    // iterator::iter_prac();
+    // iterator::iter_mut_prac();
+    // iterator::into_iter_prac();
+
+    adapter::adapter_prac();
+    adapter::filter_adapter_prac();
+    adapter::take_adapter_prac();
+    adapter::fold_adapter_prac();
+    adapter::enumerate_adapter_prac();
+    adapter::zip_adapter_prac();
+    adapter::flat_map_adapter_prac();
 
 
 }
