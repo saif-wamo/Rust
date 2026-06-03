@@ -10,6 +10,9 @@ pub mod iterator;
 pub mod adapter;
 pub mod error_handling;
 pub mod exercise_2;
+pub mod excercise_4;
+pub mod excercise_5;
+pub mod excercise_6;
 fn main() {
     // println!("Fibonacci Through loop");
     // let mut x= task1::fibonacci(4);
@@ -73,25 +76,32 @@ fn main() {
     // adapter::zip_adapter_prac();
     // adapter::flat_map_adapter_prac();
 
-    error_handling::open_file();
-    let s=error_handling::open_and_read_file();
-    match s {
-        Ok(content)=>{
-            println!("File content:\n{}",content);
-        },
-        Err(error)=>{            
-            println!("Error reading the file: {:?}",error);
-        } 
-    };
-    error_handling::anyhow_error();
-    let r=error_handling::fetch_data(404);
-    match r {
-        Ok(content)=>{
-            println!("Fetched data:\n{}",content);
-        },
-        Err(error)=>{            
-            println!("Error fetching data: {:?}",error);
-        } 
-    }
+    // error_handling::open_file();
+    // let s=error_handling::open_and_read_file();
+    // match s {
+    //     Ok(content)=>{
+    //         println!("File content:\n{}",content);
+    //     },
+    //     Err(error)=>{            
+    //         println!("Error reading the file: {:?}",error);
+    //     } 
+    // };
+    // error_handling::anyhow_error();
+    // let r=error_handling::fetch_data(404);
+    // match r {
+    //     Ok(content)=>{
+    //         println!("Fetched data:\n{}",content);
+    //     },
+    //     Err(error)=>{            
+    //         println!("Error fetching data: {:?}",error);
+    //     } 
+    // }
+
+
+    // excercise_4::run();
+    // excercise_5::run();
+    excercise_6::run();
+
+
 }
 
