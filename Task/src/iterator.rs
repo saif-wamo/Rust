@@ -22,3 +22,15 @@ pub fn into_iter_prac(){
     let consumed: Vec<_> = numbers.into_iter().map(|x| x * 2).collect();
     println!("Consumed and doubled numbers: {:?}", consumed);
 }
+pub fn prac(){
+    let numbers = vec![1, 2, 3, 4, 5];
+    let num2=vec![6,7,8,9,10];
+
+    let combine=num2.iter().chain(numbers.iter());
+    for num in combine {
+        println!("{}",num);
+    }
+}
+pub fn test_iterators(){
+    prac();
+}

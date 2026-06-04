@@ -100,7 +100,9 @@ fn main() {
 
     // excercise_4::run();
     // excercise_5::run();
-    excercise_6::run();
+    // excercise_6::run();
+
+    iterator::test_iterators();
 
 
 }
