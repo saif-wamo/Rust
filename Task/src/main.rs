@@ -13,6 +13,7 @@ pub mod exercise_2;
 pub mod excercise_4;
 pub mod excercise_5;
 pub mod excercise_6;
+pub mod borrow_and_refrence;
 fn main() {
     // println!("Fibonacci Through loop");
     // let mut x= task1::fibonacci(4);
@@ -102,7 +103,9 @@ fn main() {
     // excercise_5::run();
     // excercise_6::run();
 
-    iterator::test_iterators();
+    // iterator::test_iterators();
+
+    borrow_and_refrence::prac();
 
 
 }
