@@ -15,6 +15,7 @@ pub mod excercise_5;
 pub mod excercise_6;
 pub mod borrow_and_refrence;
 pub mod std_traits;
+pub mod lifetime;
 fn main() {
     // println!("Fibonacci Through loop");
     // let mut x= task1::fibonacci(4);
@@ -109,7 +110,8 @@ fn main() {
     // borrow_and_refrence::prac();
     
 
-   std_traits::run();
+//    std_traits::run();
+     lifetime::run();
 
 }
 

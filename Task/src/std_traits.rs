@@ -1,4 +1,4 @@
-use std::collections::HashSet;
+use std::collections::{HashMap, HashSet};
 use std::fmt;
 use std::hash::{Hash, Hasher};
 
@@ -6,6 +6,15 @@ use std::hash::{Hash, Hasher};
 struct SuperId {
     value: String,
     tag: u32,
+}
+struct Bird {
+    name: String,
+    species: String,
+}
+impl fmt::Display for Bird {
+    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+        write!(f, "{} the {}", self.name, self.species)
+    }
 }
 
 impl fmt::Display for SuperId {
@@ -84,19 +93,20 @@ pub fn run() {
     println!("4. PartialEq (Case Insensitive): {}", id1 == id2); 
 
     
-    let mut session_registry = HashSet::new();
-    session_registry.insert(id1);
-    
-
-    println!("5. Hash Registry Contains Duplicates: {}", session_registry.contains(&id2));
+    // let mut session_registry = HashSet::new();
+    // session_registry.insert(id1);
 
     
 
-    let mut ids = Vec::new();
-    ids.push(SuperId::from("User#1001"));
-    ids.push(SuperId::from("User#1002"));
+    // println!("5. Hash Registry Contains Duplicates: {}", session_registry.contains(&id2));
+
+    let mut myhash=HashMap::new();
+    myhash.insert(id1,1);
+
     
-    for sequential_id in ids{
-        println!("   >ID: {}", sequential_id);
+
+    let mut id =SuperId::from("User#10000"); 
+    for i in id{
+        println!("6. Iteration: {}", i);
     }
 }
