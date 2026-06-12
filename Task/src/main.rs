@@ -16,6 +16,9 @@ pub mod excercise_6;
 pub mod borrow_and_refrence;
 pub mod std_traits;
 pub mod lifetime;
+pub mod newTypedesign;
+pub mod type_state_design;
+pub mod builder_design;
 fn main() {
     // println!("Fibonacci Through loop");
     // let mut x= task1::fibonacci(4);
@@ -110,8 +113,14 @@ fn main() {
     // borrow_and_refrence::prac();
     
 
-//    std_traits::run();
-     lifetime::run();
+    // std_traits::run();
+    // lifetime::run();
 
+
+    // newTypedesign::run();
+    // type_state_design::run();
+    // builder_design::run();
+
+     
 }
 
