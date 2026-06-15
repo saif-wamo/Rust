@@ -12,7 +12,7 @@ pub fn fibonacii_recursion(n:i32)->i32{
 pub fn fibonacci(mut n: i32) -> i32 {
     let mut a = 0;
     let mut b = 1;
-    let mut ans = 0;
+    let mut ans;
 
     if n == 1 { return a; }
     if n == 2 { return b; }

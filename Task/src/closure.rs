@@ -1,6 +1,8 @@
+#[allow(dead_code)]
 fn add_one(arg: i32) -> i32 {
     return arg + 1;
 }
+#[allow(dead_code)]
 fn do_twice<T>(f: T, arg: i32) -> i32
 where
     T: Fn(i32) -> i32,

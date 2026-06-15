@@ -1,6 +1,6 @@
 pub fn adapter_prac(){
     let numbers = vec![1, 2, 3, 4, 5];
-    let mut iter = numbers.iter();
+    let iter = numbers.iter();
     
     let doubled: Vec<_> = iter.map(|x| x * 2).collect();    
     println!("Doubled numbers: {:?}", doubled);

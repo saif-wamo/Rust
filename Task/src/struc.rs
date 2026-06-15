@@ -40,9 +40,9 @@ fn new_vehicle()-> Vehicle{
     }
 }
 
-struct vehicle_tuple(String, String, i32);
-fn generate_vehicle()-> vehicle_tuple{
-    vehicle_tuple("Toyota".to_string(), "Corolla".to_string(), 2020)
+struct VehicleTuple(String, String, i32);
+fn generate_vehicle()-> VehicleTuple{
+    VehicleTuple("Toyota".to_string(), "Corolla".to_string(), 2020)
 }
 pub fn test_tuple_struct(){
     let car=generate_vehicle();

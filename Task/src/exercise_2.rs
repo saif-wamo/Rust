@@ -1,19 +1,19 @@
-enum event {
+enum Event {
     Click { callback: Box<dyn Fn() -> ()> },
     KeyPress{ callback: Box<dyn Fn() -> ()> },
     Resize { callback: Box<dyn Fn() -> ()>},
 }
 pub fn check()->(){
-    let mut registry:Vec<event>=Vec::new();
-    registry.push(event::Click{callback: Box::new(|| println!("Button clicked!"))});
-    registry.push(event::KeyPress{callback: Box::new(|| println!("Key pressed!"))});
-    registry.push(event::Resize{callback: Box::new(|| println!("Window resized!"))});
+    let mut registry:Vec<Event>=Vec::new();
+    registry.push(Event::Click{callback: Box::new(|| println!("Button clicked!"))});
+    registry.push(Event::KeyPress{callback: Box::new(|| println!("Key pressed!"))});
+    registry.push(Event::Resize{callback: Box::new(|| println!("Window resized!"))});
     
     for e in registry{
         match e {
-            event::Click{callback}=>callback(),
-            event::KeyPress{callback}=>callback(),
-            event::Resize{callback}=>callback(),
+            Event::Click{callback}=>callback(),
+            Event::KeyPress{callback}=>callback(),
+            Event::Resize{callback}=>callback(),
         }
     }
 

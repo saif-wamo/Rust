@@ -4,23 +4,19 @@ use std::io;
 use thiserror::Error;
 pub fn open_file(){
     let f=File::open("hello.txt");
-    let f=match f {
+    let _f=match f {
         Ok(file)=>file,
         Err(error)=>{
             panic!("Problem opening the file: {:?}",error);
         }
     };
 }
-pub fn open_and_read_file()->Result<String, io::Error>{
+pub fn open_and_read_file()->Result<String,std::io::Error>{
     let mut f=File::open("hello.txt")?;
     let mut s=String::new();
-    match f.read_to_string(&mut s){
-        Ok(_)=>return Ok(s),
-        Err(error)=>{
-            panic!("Problem reading the file: {:?}",error);
-        }
-        
-    }
+    f.read_to_string(&mut s)?;
+    return Result::Ok(s);
+
 }
 #[derive(Error, Debug)]
 pub enum DataError {
